@@ -1,5 +1,5 @@
 ---
-name: deploy-e2e
+name: thumbproof
 description: |
   Deploy production-grade mobile e2e + accessibility rigor onto ANY website —
   the pipeline hardened on a production SaaS: real-device mobile projects on
@@ -22,7 +22,7 @@ disable-model-invocation: true   # installer — operator-triggered only
 argument-hint: "[stage] — omit to run PROBE then MAP"
 ---
 
-# deploy-e2e
+# thumbproof
 
 Bootstrap the portable e2e rigor kit onto the site you are pointed at. This
 skill is the **installer** for the machinery documented in `core/MANIFEST.md`:
@@ -88,7 +88,7 @@ PROBE and MAP write/extend a single findings file —
 6. Read `stages/baseline.md`, execute the triage loop to green.
 7. Read `stages/gate.md`, install and PROVE the lane. Present the deploy
    summary.
-8. If the user names a stage (`/deploy-e2e probe|map|scaffold|auth|baseline|gate`),
+8. If the user names a stage (`/thumbproof probe|map|scaffold|auth|baseline|gate`),
    run just that stage; if its predecessor's outputs are missing, say so and
    run the predecessor first.
 

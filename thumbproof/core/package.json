@@ -1,7 +1,7 @@
 {
   "name": "e2e-suite",
   "private": true,
-  "description": "Mobile-first e2e + accessibility suite (deployed by e2e-kit)",
+  "description": "Mobile-first e2e + accessibility suite (deployed by thumbproof)",
   "scripts": {
     "test": "playwright test",
     "test:mobile": "playwright test --project=mobile --project=mobile-safari",

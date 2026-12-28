@@ -2,7 +2,7 @@
 
 Everything in this directory travels VERBATIM into the target repo's e2e
 directory (default `e2e/`), except the two files noted below. The contract is
-the same as the sibling autoteam-kit: **zero core edits per deploy** — every
+the same as the sibling nightpack: **zero core edits per deploy** — every
 site-specific value lives in one generated file, `site.config.ts`.
 
 | File | Installed as | Contract |

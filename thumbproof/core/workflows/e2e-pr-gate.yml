@@ -60,7 +60,7 @@ jobs:
       # delete this step — Playwright boots the dev server itself.
       - name: Boot the app under test
         run: |
-          echo "::error::Fill in the boot step for your stack (see deploy-e2e/stages/gate.md)"
+          echo "::error::Fill in the boot step for your stack (see thumbproof/stages/gate.md)"
           exit 1
 
       - name: Run the e2e suite

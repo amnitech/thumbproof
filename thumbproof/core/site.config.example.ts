@@ -1,7 +1,7 @@
 /**
  * site.config.ts — the ONE file that carries everything site-specific.
  *
- * The kit's contract mirrors its sibling autoteam-kit: the core (helpers,
+ * The kit's contract mirrors its sibling nightpack: the core (helpers,
  * specs, playwright config) is generic and never edited per deploy; every
  * site-specific value lives here. The SCAFFOLD stage generates this file from
  * PROBE + MAP findings; you can also fill it by hand.
